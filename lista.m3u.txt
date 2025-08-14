@@ -1,0 +1,46 @@
+﻿#EXTM3U
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Charlie_Chaplin.jpg" group-title="Comédia",Charlie Chaplin - The Kid (1921)
+https://archive.org/download/charlie_chaplin_the_kid/Charlie_Chaplin_The_Kid.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/Nosferatu_1922_film_poster.jpg" group-title="Terror",Nosferatu (1922)
+https://archive.org/download/Nosferatu1922/Nosferatu1922.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Metropolisposter.jpg" group-title="Ficção Científica",Metropolis (1927)
+https://archive.org/download/Metropolis1927/Metropolis1927.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/Plan_9_from_Outer_Space_%281959%29_poster.jpg" group-title="Ficção Científica",Plan 9 from Outer Space (1959)
+https://archive.org/download/Plan_9_from_Outer_Space/Plan_9_from_Outer_Space.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Night_of_the_Living_Dead_%281968%29_poster.jpg" group-title="Terror",Night of the Living Dead (1968)
+https://archive.org/download/night_of_the_living_dead/night_of_the_living_dead.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/His_Girl_Friday_%281940%29_poster.jpg" group-title="Comédia",His Girl Friday (1940)
+https://archive.org/download/HisGirlFriday1940/HisGirlFriday1940.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/The_General_%281926%29_poster.jpg" group-title="Ação",The General (1926)
+https://archive.org/download/TheGeneral1926/TheGeneral1926.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Hercules_in_the_Haunted_World_poster.jpg" group-title="Aventura",Hercules in the Haunted World (1961)
+https://archive.org/download/Hercules_in_the_Haunted_World/Hercules_in_the_Haunted_World.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1c/Sherlock_Holmes_Basil_Rathbone.jpg" group-title="Mistério",Sherlock Holmes and the Secret Weapon (1943)
+https://archive.org/download/SherlockHolmesAndTheSecretWeapon/SherlockHolmesAndTheSecretWeapon.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/The_Fast_and_the_Furious_1955_poster.jpg" group-title="Ação",The Fast and the Furious (1955)
+https://archive.org/download/TheFastAndTheFurious1955/TheFastAndTheFurious1955.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Dick_Tracy_Meets_Gruesome_poster.jpg" group-title="Crime",Dick Tracy Meets Gruesome (1947)
+https://archive.org/download/DickTracyMeetsGruesome/DickTracyMeetsGruesome.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/Topper_Returns_poster.jpg" group-title="Comédia",Topper Returns (1941)
+https://archive.org/download/Topper_Returns/Topper_Returns.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Suddenly_%281954%29_poster.jpg" group-title="Suspense",Suddenly (1954)
+https://archive.org/download/Suddenly1954/Suddenly1954.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dc/Last_Man_on_Earth_1964_poster.jpg" group-title="Terror",The Last Man on Earth (1964)
+https://archive.org/download/TheLastManOnEarth1964/TheLastManOnEarth1964.mp4
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/The_Snows_of_Kilimanjaro_1952_poster.jpg" group-title="Drama",The Snows of Kilimanjaro (1952)
+https://archive.org/download/TheSnowsOfKilimanjaro1952/TheSnowsOfKilimanjaro1952.mp4
